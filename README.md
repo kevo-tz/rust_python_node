@@ -5,7 +5,7 @@ Node.js for multi-language development. Published for `linux/amd64` and
 `linux/arm64`.
 
 - Slim Trixie base
-- Rust 1.100.1
+- Rust 1.100.0
 - Node.js 26.13.1
 - Python 3.15.2 (managed by uv)
 - uv 0.13.10
@@ -100,7 +100,7 @@ the caller's UID.
 Pin the toolchain tag for approximate reproducibility:
 
 ```bash
-docker pull kevotz/rust_python_node:v1.100.1-node26.13.1-py3.15.2-uv0.13.10
+docker pull kevotz/rust_python_node:v1.100.0-node26.13.1-py3.15.2-uv0.13.10
 ```
 
 `v<toolchain>` is mutable: the weekly rebuild can move it when Debian or the

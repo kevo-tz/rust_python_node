@@ -6,8 +6,8 @@ All notable consumer-visible changes to this image are recorded here.
 
 ### Changed
 
-- Toolchain updates: Rust 1.100.0 to 1.100.1 and uv 0.13.9 to 0.13.10. Node.js
-  26.13.1 and Python 3.15.2 remain unchanged.
+- Toolchain update: uv 0.13.9 to 0.13.10. Rust 1.100.0, Node.js 26.13.1, and
+  Python 3.15.2 remain unchanged.
 
 ### Added
 
