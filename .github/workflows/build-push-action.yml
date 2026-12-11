@@ -55,7 +55,7 @@ jobs:
         run: |
           docker run --rm \
             -v "$PWD:/mnt" -w /mnt \
-            hadolint/hadolint:v2.15.1 \
+            hadolint/hadolint:v2.16.1 \
             hadolint --config .hadolint.yaml --failure-threshold error Dockerfile
 
       - name: Actionlint

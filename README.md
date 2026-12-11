@@ -5,10 +5,10 @@ Node.js for multi-language development. Published for `linux/amd64` and
 `linux/arm64`.
 
 - Slim Trixie base
-- Rust 1.100.0
-- Node.js 26.13.1
+- Rust 1.100.1
+- Node.js 26.15.0
 - Python 3.15.2 (managed by uv)
-- uv 0.13.10
+- uv 0.13.14
 
 ## What's included
 
@@ -100,7 +100,7 @@ the caller's UID.
 Pin the toolchain tag for approximate reproducibility:
 
 ```bash
-docker pull kevotz/rust_python_node:v1.100.0-node26.13.1-py3.15.2-uv0.13.10
+docker pull kevotz/rust_python_node:v1.100.1-node26.15.0-py3.15.2-uv0.13.14
 ```
 
 `v<toolchain>` is mutable: the weekly rebuild can move it when Debian or the
@@ -125,11 +125,10 @@ ship Debian security updates; ordinary pushes do not.
 
 ## Image size
 
-Measured from the built image's amd64 registry manifest: about 527 MB
-compressed. The local uncompressed image is about 2.07 GB. The
-workflow records both compressed size and pull-to-hello-world time in the job
-summary and warns above 600 MB or 8 minutes; those thresholds do not block a
-release.
+Measured from the built image's amd64 manifest: about 548 MB compressed. The
+local uncompressed image is about 2.16 GB. The workflow records both compressed
+size and pull-to-hello-world time in the job summary and warns above 600 MB or 8
+minutes; those thresholds do not block a release.
 
 ## Troubleshooting
 
@@ -145,7 +144,7 @@ Contributions are welcome. Before opening a pull request:
 
 ```bash
 shellcheck .github/scripts/*.sh scripts/*.sh
-docker run --rm -v "$PWD:/mnt" -w /mnt hadolint/hadolint:v2.15.1 \
+docker run --rm -v "$PWD:/mnt" -w /mnt hadolint/hadolint:v2.16.1 \
   hadolint --failure-threshold error Dockerfile
 docker run --rm -v "$PWD:/repo" -w /repo rhysd/actionlint:1.7.12
 ```
