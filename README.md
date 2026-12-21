@@ -144,6 +144,7 @@ Contributions are welcome. Before opening a pull request:
 
 ```bash
 shellcheck .github/scripts/*.sh scripts/*.sh
+scripts/test-prune.sh
 docker run --rm -v "$PWD:/mnt" -w /mnt hadolint/hadolint:v2.17.0 \
   hadolint --config .hadolint.yaml --failure-threshold error Dockerfile
 docker run --rm -v "$PWD:/repo" -w /repo rhysd/actionlint:1.7.12

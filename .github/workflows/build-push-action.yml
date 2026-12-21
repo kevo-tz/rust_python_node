@@ -51,6 +51,9 @@ jobs:
       - name: Shellcheck
         run: shellcheck .github/scripts/*.sh scripts/*.sh
 
+      - name: Pruner test (mock Docker Hub)
+        run: scripts/test-prune.sh
+
       - name: Hadolint
         run: |
           docker run --rm \

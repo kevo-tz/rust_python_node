@@ -4,11 +4,6 @@ All notable consumer-visible changes to this image are recorded here.
 
 ## Unreleased
 
-### Changed
-
-- Toolchain updates: Rust 1.100.0 to 1.100.1, Node.js 26.13.1 to 26.15.1,
-  Python 3.15.2 to 3.15.3, and uv 0.13.10 to 0.14.0.
-
 ### Added
 
 - Native build toolchain in the final image: `build-essential` (`gcc`, `g++`,
@@ -23,6 +18,8 @@ All notable consumer-visible changes to this image are recorded here.
 
 ### Changed
 
+- Toolchain updates: Rust 1.100.0 to 1.100.1, Node.js 26.13.1 to 26.15.1,
+  Python 3.15.2 to 3.15.3, and uv 0.13.10 to 0.14.0.
 - Toolchain updates: Rust 1.99.1 to 1.100.0, Node.js 26.12.1 to 26.13.1,
   Python 3.15.1 to 3.15.2, and uv 0.13.5 to 0.13.9.
 - Release tags are promoted only after amd64 and arm64 smoke tests pass. The
