@@ -11,7 +11,8 @@ set -euo pipefail
 
 REPO="${IMAGE:?IMAGE env var is required}"
 KEEP="${KEEP_RPN_TAGS:-10}"
-HUB_API="https://hub.docker.com/v2"
+# HUB_API is overridable so tests can point the pruner at a mock server.
+HUB_API="${HUB_API:-https://hub.docker.com/v2}"
 LAST_STATUS=""
 
 log() { printf '%s\n' "$*"; }
