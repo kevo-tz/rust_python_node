@@ -14,7 +14,7 @@ root="$(cd "$(dirname "$0")/.." && pwd)"
 pruner="${root}/.github/scripts/prune-rpn-tags.sh"
 work="$(mktemp -d)"
 server_pid=""
-# shellcheck disable=SC2317  # invoked via trap
+# shellcheck disable=SC2317,SC2329  # invoked via trap
 cleanup() {
   if [[ -n "$server_pid" ]]; then
     kill "$server_pid" 2>/dev/null || true
@@ -93,7 +93,7 @@ check() {
 
 # reset <tag-count> : tags rpn-01 (oldest) .. rpn-NN (newest), plus a non-rpn tag
 reset() {
-  rm -f "${state}"/*
+  rm -f "${state:?}"/*
   python3 - "$1" > "${state}/tags.json" <<'PY'
 import json, sys
 n = int(sys.argv[1])
